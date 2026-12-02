@@ -39,6 +39,10 @@
     "state": "Napo",
     "country": "Ecuador"
   },
+  "-0.97,29.64": {
+    "state": "Kanungu",
+    "country": "Uganda"
+  },
   "-1.37,-89.74": {
     "municipality": "Parroquia Isla Santa María (Floreana) (Cab. en Pto. Velasco Ibarra)",
     "county": "Cantón San Cristóbal",
@@ -55,13 +59,35 @@
     "state": "Northern Province",
     "country": "Rwanda"
   },
+  "-1.51,35.02": {
+    "county": "Transmara West",
+    "state": "Narok",
+    "country": "Kenya"
+  },
+  "-1.55,34.90": {
+    "state": "Mara Region",
+    "country": "Tanzania"
+  },
   "-1.56,34.89": {
+    "state": "Mara Region",
+    "country": "Tanzania"
+  },
+  "-1.56,34.90": {
     "state": "Mara Region",
     "country": "Tanzania"
   },
   "-12.44,130.83": {
     "city": "Darwin",
     "country": "Australia"
+  },
+  "-12.47,130.85": {
+    "city": "Darwin",
+    "country": "Australia"
+  },
+  "-12.61,49.16": {
+    "county": "Antsiranana II",
+    "state": "Diana Region",
+    "country": "Madagascar"
   },
   "-12.61,49.17": {
     "county": "Antsiranana II",
@@ -105,6 +131,11 @@
     "state": "Mato Grosso",
     "country": "Brazil"
   },
+  "-15.80,-47.89": {
+    "city": "Plano Piloto",
+    "state": "Federal District",
+    "country": "Brazil"
+  },
   "-16.60,145.97": {
     "state": "Queensland",
     "country": "Australia"
@@ -120,6 +151,11 @@
     "state": "Arequipa",
     "country": "Peru"
   },
+  "-17.25,-56.66": {
+    "municipality": "Barão de Melgaço",
+    "state": "Mato Grosso",
+    "country": "Brazil"
+  },
   "-17.27,-56.69": {
     "village": "Barão de Melgaço",
     "state": "Mato Grosso",
@@ -128,6 +164,11 @@
   "-17.47,-149.78": {
     "state": "French Polynesia",
     "country": "France"
+  },
+  "-17.93,25.86": {
+    "city": "Livingstone",
+    "state": "Southern Province",
+    "country": "Zambia"
   },
   "-18.99,16.37": {
     "state": "Oshikoto",
@@ -260,11 +301,22 @@
     "state": "Antofagasta Region",
     "country": "Chile"
   },
+  "-23.53,-46.63": {
+    "municipality": "São Paulo",
+    "state": "São Paulo",
+    "country": "Brazil"
+  },
   "-23.62,132.73": {
     "country": "Australia"
   },
   "-23.71,133.88": {
     "country": "Australia"
+  },
+  "-24.13,-69.21": {
+    "city": "Antofagasta",
+    "county": "Provincia de Antofagasta",
+    "state": "Antofagasta Region",
+    "country": "Chile"
   },
   "-24.24,18.03": {
     "state": "Hardap",
@@ -302,6 +354,33 @@
     "state": "Maputo Province",
     "country": "Mozambique"
   },
+  "-27.30,22.39": {
+    "city": "Tsantsabane Local Municipality",
+    "county": "ZF Mgcawu District Municipality",
+    "state": "Northern Cape",
+    "country": "South Africa"
+  },
+  "-27.39,32.71": {
+    "city": "uMhlabuyalingana Local Municipality",
+    "county": "Umkhanyakude District Municipality",
+    "state": "KwaZulu-Natal",
+    "country": "South Africa"
+  },
+  "-27.78,32.35": {
+    "city": "The Big Five False Bay Local Municipality",
+    "county": "Umkhanyakude District Municipality",
+    "state": "KwaZulu-Natal",
+    "country": "South Africa"
+  },
+  "-28.05,-48.61": {
+    "municipality": "Garopaba",
+    "state": "Santa Catarina",
+    "country": "Brazil"
+  },
+  "-28.09,-48.63": {
+    "state": "Santa Catarina",
+    "country": "Brazil"
+  },
   "-29.09,-50.37": {
     "municipality": "Jaquirana",
     "state": "Rio Grande do Sul",
@@ -325,6 +404,11 @@
     "state": "Eastern Cape",
     "country": "South Africa"
   },
+  "-31.96,115.86": {
+    "city": "Perth",
+    "state": "Western Australia",
+    "country": "Australia"
+  },
   "-32.44,136.07": {
     "state": "South Australia",
     "country": "Australia"
@@ -337,7 +421,23 @@
     "state": "New South Wales",
     "country": "Australia"
   },
+  "-33.00,150.00": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
   "-33.05,146.21": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.06,150.09": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.12,150.29": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.13,150.29": {
     "state": "New South Wales",
     "country": "Australia"
   },
@@ -353,6 +453,11 @@
     "state": "Santiago Metropolitan Region",
     "country": "Chile"
   },
+  "-33.48,151.29": {
+    "city": "Gosford",
+    "state": "New South Wales",
+    "country": "Australia"
+  },
   "-33.68,150.75": {
     "city": "Sydney",
     "state": "New South Wales",
@@ -363,6 +468,28 @@
     "county": "Provincia de San Antonio",
     "state": "Valparaiso Region",
     "country": "Chile"
+  },
+  "-33.82,150.01": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.86,151.21": {
+    "city": "Sydney",
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.86,151.29": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.87,151.20": {
+    "city": "Sydney",
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-33.91,147.93": {
+    "state": "New South Wales",
+    "country": "Australia"
   },
   "-33.91,18.42": {
     "city": "Cape Town",
@@ -406,6 +533,18 @@
     "state": "New South Wales",
     "country": "Australia"
   },
+  "-35.02,150.77": {
+    "state": "New South Wales",
+    "country": "Australia"
+  },
+  "-35.29,149.13": {
+    "city": "Canberra",
+    "country": "Australia"
+  },
+  "-35.46,142.23": {
+    "state": "Victoria",
+    "country": "Australia"
+  },
   "-35.53,144.97": {
     "state": "New South Wales",
     "country": "Australia"
@@ -433,7 +572,29 @@
     "state": "Biobio Region",
     "country": "Chile"
   },
+  "-38.50,-71.41": {
+    "town": "Lonquimay",
+    "county": "Provincia de Malleco",
+    "state": "Araucania Region",
+    "country": "Chile"
+  },
+  "-38.60,142.86": {
+    "state": "Victoria",
+    "country": "Australia"
+  },
+  "-38.64,143.05": {
+    "state": "Victoria",
+    "country": "Australia"
+  },
+  "-38.65,143.61": {
+    "state": "Victoria",
+    "country": "Australia"
+  },
   "-38.67,143.11": {
+    "state": "Victoria",
+    "country": "Australia"
+  },
+  "-38.88,146.23": {
     "state": "Victoria",
     "country": "Australia"
   },
@@ -456,9 +617,19 @@
     "state": "Río Negro",
     "country": "Argentina"
   },
+  "-41.11,172.63": {
+    "county": "Tasman District",
+    "state": "Tasman",
+    "country": "New Zealand"
+  },
   "-41.15,147.48": {
     "state": "Tasmania",
     "country": "Australia"
+  },
+  "-41.40,172.55": {
+    "county": "Tasman District",
+    "state": "Tasman",
+    "country": "New Zealand"
   },
   "-41.50,147.80": {
     "state": "Tasmania",
@@ -484,14 +655,33 @@
     "state": "Canterbury",
     "country": "New Zealand"
   },
+  "-42.31,173.61": {
+    "county": "Kaikōura District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
   "-42.39,172.35": {
     "county": "Buller District",
     "state": "West Coast",
     "country": "New Zealand"
   },
+  "-42.58,148.07": {
+    "state": "Tasmania",
+    "country": "Australia"
+  },
   "-42.76,147.24": {
     "state": "Tasmania",
     "country": "Australia"
+  },
+  "-42.87,171.19": {
+    "county": "Westland District",
+    "state": "West Coast",
+    "country": "New Zealand"
+  },
+  "-42.90,171.54": {
+    "county": "Westland District",
+    "state": "West Coast",
+    "country": "New Zealand"
   },
   "-43.01,171.72": {
     "county": "Selwyn District",
@@ -513,6 +703,11 @@
     "state": "Tasmania",
     "country": "Australia"
   },
+  "-43.13,171.70": {
+    "county": "Selwyn District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
   "-43.16,148.16": {
     "country": "Australia"
   },
@@ -531,6 +726,61 @@
   "-43.37,147.34": {
     "state": "Tasmania",
     "country": "Australia"
+  },
+  "-43.48,171.22": {
+    "county": "Ashburton District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.51,171.32": {
+    "county": "Ashburton District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.53,172.62": {
+    "city": "Linwood-Central-Heathcote Community",
+    "county": "Christchurch City",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.53,172.63": {
+    "city": "Linwood-Central-Heathcote Community",
+    "county": "Christchurch City",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.53,172.64": {
+    "city": "Linwood-Central-Heathcote Community",
+    "county": "Christchurch City",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.54,171.03": {
+    "county": "Ashburton District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.56,172.75": {
+    "city": "Christchurch",
+    "county": "Christchurch City",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.60,171.03": {
+    "county": "Ashburton District",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.69,172.65": {
+    "city": "Banks Peninsula Community",
+    "county": "Christchurch City",
+    "state": "Canterbury",
+    "country": "New Zealand"
+  },
+  "-43.72,170.07": {
+    "county": "Mackenzie District",
+    "state": "Canterbury",
+    "country": "New Zealand"
   },
   "-50.33,-72.27": {
     "town": "El Calafate",
@@ -564,6 +814,16 @@
     "county": "Probolinggo",
     "state": "East Java",
     "country": "Indonesia"
+  },
+  "-8.03,-34.94": {
+    "municipality": "Recife",
+    "state": "Pernambuco",
+    "country": "Brazil"
+  },
+  "-8.06,-34.88": {
+    "municipality": "Recife",
+    "state": "Pernambuco",
+    "country": "Brazil"
   },
   "-8.11,114.24": {
     "county": "Banyuwangi",
@@ -696,6 +956,10 @@
   "11.83,102.50": {
     "country": "Thailand"
   },
+  "11.99,93.01": {
+    "state": "Andaman and Nicobar Islands",
+    "country": "India"
+  },
   "12.10,108.36": {
     "county": "Xã Đam Rông 4",
     "state": "Lâm Đồng Province",
@@ -734,6 +998,11 @@
     "state": "Siem Reap",
     "country": "Cambodia"
   },
+  "13.54,100.58": {
+    "city": "Laem Fa Pha Subdistrict",
+    "county": "Laem Fa Pha Subdistrict Administrative Organization",
+    "country": "Thailand"
+  },
   "13.54,100.63": {
     "town": "Bang Pu Subdistrict Municipality",
     "county": "Mueang Samut Prakan District",
@@ -757,12 +1026,32 @@
     "state": "Champasak Province",
     "country": "Laos"
   },
+  "13.95,105.92": {
+    "county": "Khong District",
+    "state": "Champasak Province",
+    "country": "Laos"
+  },
   "13.96,105.92": {
     "county": "Khong District",
     "state": "Champasak Province",
     "country": "Laos"
   },
+  "13.96,105.99": {
+    "county": "Khong District",
+    "state": "Champasak Province",
+    "country": "Laos"
+  },
+  "13.98,105.91": {
+    "county": "Khong District",
+    "state": "Champasak Province",
+    "country": "Laos"
+  },
   "13.98,105.92": {
+    "county": "Khong District",
+    "state": "Champasak Province",
+    "country": "Laos"
+  },
+  "13.99,105.90": {
     "county": "Khong District",
     "state": "Champasak Province",
     "country": "Laos"
@@ -792,6 +1081,11 @@
     "country": "Honduras"
   },
   "14.85,105.81": {
+    "town": "Champassack District",
+    "state": "Champasak Province",
+    "country": "Laos"
+  },
+  "14.89,105.88": {
     "town": "Champassack District",
     "state": "Champasak Province",
     "country": "Laos"
@@ -829,6 +1123,11 @@
     "county": "Hosapete taluk",
     "state": "Karnataka",
     "country": "India"
+  },
+  "15.53,106.27": {
+    "county": "Lao Ngam District",
+    "state": "Salavan Province",
+    "country": "Laos"
   },
   "16.12,108.26": {
     "city": "Đà Nẵng",
@@ -872,6 +1171,18 @@
     "country": "India"
   },
   "18.92,102.39": {
+    "county": "Vangvieng District",
+    "state": "Vientiane Province",
+    "country": "Laos"
+  },
+  "18.92,102.44": {
+    "city": "Vang Vieng",
+    "county": "Vangvieng District",
+    "state": "Vientiane Province",
+    "country": "Laos"
+  },
+  "18.92,102.46": {
+    "city": "Vang Vieng",
     "county": "Vangvieng District",
     "state": "Vientiane Province",
     "country": "Laos"
@@ -947,6 +1258,25 @@
     "state": "Guangdong",
     "country": "China"
   },
+  "22.22,92.20": {
+    "city": "Bandarban",
+    "county": "Bandarban Sadar Upazila",
+    "state": "Chattogram Division",
+    "country": "Bangladesh"
+  },
+  "22.25,80.80": {
+    "county": "Baihar Tahsil",
+    "state": "Madhya Pradesh",
+    "country": "India"
+  },
+  "22.27,114.15": {
+    "city": "Hong Kong",
+    "country": "China"
+  },
+  "22.29,114.17": {
+    "city": "Hong Kong",
+    "country": "China"
+  },
   "22.36,88.43": {
     "city": "Baruipur",
     "county": "Baruipur",
@@ -1001,6 +1331,12 @@
   },
   "23.66,90.42": {
     "county": "Keraniganj Subdistrict",
+    "state": "Dhaka Division",
+    "country": "Bangladesh"
+  },
+  "23.82,90.35": {
+    "city": "Dhaka",
+    "county": "Dhaka Metropolitan",
     "state": "Dhaka Division",
     "country": "Bangladesh"
   },
@@ -1060,6 +1396,22 @@
     "state": "Luxor",
     "country": "Egypt"
   },
+  "25.79,88.67": {
+    "city": "Sundarpur Union",
+    "county": "Kaharole Upazila",
+    "state": "Rangpur Division",
+    "country": "Bangladesh"
+  },
+  "25.81,110.16": {
+    "city": "Longsheng",
+    "state": "Guangxi",
+    "country": "China"
+  },
+  "25.82,110.16": {
+    "city": "Longsheng",
+    "state": "Guangxi",
+    "country": "China"
+  },
   "25.94,91.79": {
     "county": "Umling",
     "state": "Meghalaya",
@@ -1090,6 +1442,11 @@
     "city": "Bharatpur",
     "county": "Bharatpur Tehsil",
     "state": "Rajasthan",
+    "country": "India"
+  },
+  "27.24,95.45": {
+    "county": "Margherita",
+    "state": "Assam",
     "country": "India"
   },
   "27.48,96.38": {
@@ -1124,6 +1481,11 @@
     "state": "Bagamati Province",
     "country": "Nepal"
   },
+  "27.61,84.20": {
+    "county": "Chitwan",
+    "state": "Bagamati Province",
+    "country": "Nepal"
+  },
   "27.62,84.15": {
     "municipality": "Kawasoti",
     "county": "Nawalpur District",
@@ -1134,6 +1496,12 @@
     "municipality": "Dakshinkali Municipality",
     "county": "Kathmandu",
     "state": "Bagamati Province",
+    "country": "Nepal"
+  },
+  "27.67,86.82": {
+    "municipality": "Mahakulung",
+    "county": "Solukhumbu",
+    "state": "Koshi Province",
     "country": "Nepal"
   },
   "27.67,96.43": {
@@ -1149,6 +1517,12 @@
   },
   "27.70,85.39": {
     "municipality": "Kageshwori Manohara Municipality",
+    "county": "Kathmandu",
+    "state": "Bagamati Province",
+    "country": "Nepal"
+  },
+  "27.72,85.39": {
+    "municipality": "Gokarneshwar Municipality",
     "county": "Kathmandu",
     "state": "Bagamati Province",
     "country": "Nepal"
@@ -1244,6 +1618,11 @@
     "state": "Canary Islands",
     "country": "Spain"
   },
+  "28.10,-16.75": {
+    "city": "Adeje",
+    "state": "Canary Islands",
+    "country": "Spain"
+  },
   "28.13,-17.26": {
     "village": "Vallehermoso",
     "state": "Canary Islands",
@@ -1291,6 +1670,10 @@
     "state": "Canary Islands",
     "country": "Spain"
   },
+  "29.21,30.42": {
+    "state": "Faiyum",
+    "country": "Egypt"
+  },
   "29.32,47.84": {
     "county": "Sulaibikhat",
     "state": "Capital Governorate",
@@ -1315,6 +1698,11 @@
     "city": "Giza",
     "state": "Aj Jiza",
     "country": "Egypt"
+  },
+  "30.60,34.80": {
+    "city": "Ramat Negev Regional Council",
+    "state": "South District",
+    "country": "Israel"
   },
   "30.64,104.09": {
     "city": "Jinjiang District",
@@ -1363,7 +1751,17 @@
     "state": "Himachal Pradesh",
     "country": "India"
   },
+  "32.24,78.06": {
+    "county": "Spiti",
+    "state": "Himachal Pradesh",
+    "country": "India"
+  },
   "32.30,78.02": {
+    "county": "Spiti",
+    "state": "Himachal Pradesh",
+    "country": "India"
+  },
+  "32.40,77.95": {
     "county": "Spiti",
     "state": "Himachal Pradesh",
     "country": "India"
@@ -1398,6 +1796,13 @@
     "state": "Himachal Pradesh",
     "country": "India"
   },
+  "32.66,51.68": {
+    "city": "Isfahan",
+    "municipality": "بخش مرکزی شهرستان اصفهان",
+    "county": "Isfahan County",
+    "state": "Isfahan Province",
+    "country": "Iran"
+  },
   "32.68,-16.95": {
     "city": "Funchal",
     "country": "Portugal"
@@ -1409,6 +1814,13 @@
   "32.74,-16.89": {
     "city": "Santana",
     "village": "São Roque do Faial",
+    "country": "Portugal"
+  },
+  "32.75,-16.70": {
+    "country": "Portugal"
+  },
+  "32.81,-16.88": {
+    "city": "Santana",
     "country": "Portugal"
   },
   "32.81,-17.14": {
@@ -1539,6 +1951,24 @@
     "state": "Ladakh",
     "country": "India"
   },
+  "33.95,51.37": {
+    "city": "Kuhpayeh RD",
+    "county": "Kashan County",
+    "state": "Isfahan Province",
+    "country": "Iran"
+  },
+  "33.97,51.44": {
+    "city": "Kashan",
+    "county": "Kashan County",
+    "state": "Isfahan Province",
+    "country": "Iran"
+  },
+  "33.98,51.44": {
+    "city": "Kashan",
+    "county": "Kashan County",
+    "state": "Isfahan Province",
+    "country": "Iran"
+  },
   "34.00,-4.30": {
     "village": "Smià",
     "municipality": "caïdat de Bni Ourain Al Gharbia",
@@ -1610,9 +2040,21 @@
     "city": "Osaka",
     "country": "Japan"
   },
+  "34.64,50.88": {
+    "city": "Qom",
+    "county": "Qom County",
+    "state": "Qom Province",
+    "country": "Iran"
+  },
   "34.65,135.51": {
     "city": "Osaka",
     "country": "Japan"
+  },
+  "34.65,50.89": {
+    "city": "Qom",
+    "county": "Qom County",
+    "state": "Qom Province",
+    "country": "Iran"
   },
   "34.71,10.75": {
     "county": "الحي الخيري",
@@ -1626,11 +2068,51 @@
     "state": "Rabat-Salé-Kénitra",
     "country": "Morocco"
   },
+  "34.87,32.34": {
+    "state": "Cyprus",
+    "country": "Cyprus"
+  },
   "34.89,-1.31": {
     "city": "Tlemcen",
     "county": "Tlemcen District",
     "state": "Tlemcen",
     "country": "Algeria"
+  },
+  "34.97,34.05": {
+    "town": "Ayia Napa",
+    "county": "Agia Napa Municipality",
+    "state": "Cyprus",
+    "country": "Cyprus"
+  },
+  "34.97,50.93": {
+    "city": "Qomrud RD",
+    "county": "Qom County",
+    "state": "Qom Province",
+    "country": "Iran"
+  },
+  "35.00,135.78": {
+    "city": "Kyoto",
+    "country": "Japan"
+  },
+  "35.01,135.68": {
+    "city": "Kyoto",
+    "country": "Japan"
+  },
+  "35.01,135.77": {
+    "city": "Kyoto",
+    "country": "Japan"
+  },
+  "35.02,135.67": {
+    "city": "Kyoto",
+    "country": "Japan"
+  },
+  "35.02,135.68": {
+    "city": "Kyoto",
+    "country": "Japan"
+  },
+  "35.03,135.71": {
+    "city": "Kyoto",
+    "country": "Japan"
   },
   "35.06,26.08": {
     "city": "Lefki Municipal Unit",
@@ -1666,6 +2148,11 @@
     "county": "Lasithi Regional Unit",
     "state": "Region of Crete",
     "country": "Greece"
+  },
+  "35.24,9.12": {
+    "county": "سبيطلة",
+    "state": "Kasserine",
+    "country": "Tunisia"
   },
   "35.28,129.07": {
     "city": "Busan",
@@ -1704,10 +2191,26 @@
     "city": "Shibuya",
     "country": "Japan"
   },
+  "35.67,139.76": {
+    "city": "Chuo",
+    "country": "Japan"
+  },
   "35.68,10.10": {
     "county": "الجامع الشمالية",
     "state": "Kairouan",
     "country": "Tunisia"
+  },
+  "35.68,139.71": {
+    "city": "Shibuya",
+    "country": "Japan"
+  },
+  "35.69,139.71": {
+    "city": "Shinjuku",
+    "country": "Japan"
+  },
+  "35.71,139.81": {
+    "city": "Sumida",
+    "country": "Japan"
   },
   "35.74,-83.79": {
     "county": "Blount County",
@@ -1753,9 +2256,19 @@
     "state": "Nevada",
     "country": "United States"
   },
+  "36.40,9.24": {
+    "county": "دقة",
+    "state": "Béja",
+    "country": "Tunisia"
+  },
   "36.40,9.90": {
     "county": "الغريفات",
     "state": "Zaghouan Governorate",
+    "country": "Tunisia"
+  },
+  "36.42,9.22": {
+    "county": "دقة",
+    "state": "Béja",
     "country": "Tunisia"
   },
   "36.46,-114.52": {
@@ -1803,6 +2316,11 @@
     "state": "Ben Arous",
     "country": "Tunisia"
   },
+  "36.81,10.13": {
+    "city": "Tunis",
+    "state": "Tunis",
+    "country": "Tunisia"
+  },
   "36.85,10.57": {
     "country": "Tunisia"
   },
@@ -1815,6 +2333,12 @@
     "town": "Köyceğiz",
     "country": "Turkey"
   },
+  "36.96,-3.36": {
+    "city": "Capileira",
+    "county": "Comarca de la Alpujarra Granadina",
+    "state": "Andalusia",
+    "country": "Spain"
+  },
   "36.97,10.98": {
     "county": "صاحب الجبل جنوبية",
     "state": "Nabeul",
@@ -1824,6 +2348,11 @@
     "county": "أوتيك",
     "state": "Bizerte",
     "country": "Tunisia"
+  },
+  "37.10,-109.99": {
+    "county": "San Juan County",
+    "state": "Utah",
+    "country": "United States"
   },
   "37.11,9.66": {
     "county": "أحواز ماطر",
@@ -1855,6 +2384,16 @@
     "state": "Andalusia",
     "country": "Spain"
   },
+  "37.41,-122.18": {
+    "county": "Santa Clara County",
+    "state": "California",
+    "country": "United States"
+  },
+  "37.43,-122.17": {
+    "county": "Santa Clara County",
+    "state": "California",
+    "country": "United States"
+  },
   "37.58,-0.86": {
     "city": "La Unión",
     "county": "Campo de Cartagena y Mar Menor",
@@ -1868,6 +2407,11 @@
   "37.58,126.99": {
     "city": "Seoul",
     "country": "South Korea"
+  },
+  "37.63,-112.16": {
+    "county": "Garfield County",
+    "state": "Utah",
+    "country": "United States"
   },
   "37.71,20.98": {
     "city": "Zakynthos Municipal Unit",
@@ -1883,6 +2427,11 @@
   "37.75,30.14": {
     "city": "Burdur Merkez",
     "country": "Turkey"
+  },
+  "37.77,-122.47": {
+    "city": "San Francisco",
+    "state": "California",
+    "country": "United States"
   },
   "37.77,-25.30": {
     "town": "Povoação",
@@ -1904,11 +2453,25 @@
     "state": "California",
     "country": "United States"
   },
+  "37.80,-122.45": {
+    "city": "San Francisco",
+    "state": "California",
+    "country": "United States"
+  },
+  "37.80,28.60": {
+    "town": "Karacasu",
+    "country": "Turkey"
+  },
   "37.80,28.80": {
     "town": "Babadağ",
     "country": "Turkey"
   },
   "37.81,-122.37": {
+    "city": "San Francisco",
+    "state": "California",
+    "country": "United States"
+  },
+  "37.81,-122.48": {
     "city": "San Francisco",
     "state": "California",
     "country": "United States"
@@ -1939,6 +2502,11 @@
     "state": "California",
     "country": "United States"
   },
+  "37.99,-122.97": {
+    "county": "Marin County",
+    "state": "California",
+    "country": "United States"
+  },
   "38.00,-122.36": {
     "city": "Richmond",
     "county": "Contra Costa County",
@@ -1951,9 +2519,19 @@
     "state": "California",
     "country": "United States"
   },
+  "38.00,-123.02": {
+    "county": "Marin County",
+    "state": "California",
+    "country": "United States"
+  },
   "38.08,30.20": {
     "town": "Dinar",
     "country": "Turkey"
+  },
+  "38.28,-122.25": {
+    "county": "Napa County",
+    "state": "California",
+    "country": "United States"
   },
   "38.34,35.05": {
     "town": "Yeşilhisar",
@@ -2005,6 +2583,11 @@
     "municipality": "Horta",
     "country": "Portugal"
   },
+  "38.65,34.85": {
+    "village": "Göreme",
+    "county": "Nevşehir",
+    "country": "Turkey"
+  },
   "38.65,39.62": {
     "city": "Elâzığ",
     "country": "Turkey"
@@ -2017,6 +2600,12 @@
   },
   "38.86,15.25": {
     "country": "Italy"
+  },
+  "38.93,-74.96": {
+    "village": "Cape May Point",
+    "county": "Cape May County",
+    "state": "New Jersey",
+    "country": "United States"
   },
   "39.29,-6.38": {
     "city": "Cáceres",
@@ -2075,6 +2664,9 @@
     "state": "California",
     "country": "United States"
   },
+  "39.72,3.48": {
+    "country": "Spain"
+  },
   "39.73,-121.84": {
     "city": "Chico",
     "county": "Butte County",
@@ -2112,6 +2704,12 @@
     "county": "Castelo Branco",
     "country": "Portugal"
   },
+  "40.18,-122.24": {
+    "town": "Red Bluff",
+    "county": "Tehama County",
+    "state": "California",
+    "country": "United States"
+  },
   "40.37,49.83": {
     "city": "Sabail Raion",
     "country": "Azerbaijan"
@@ -2128,6 +2726,17 @@
     "state": "Pennsylvania",
     "country": "United States"
   },
+  "40.46,-121.50": {
+    "county": "Shasta County",
+    "state": "California",
+    "country": "United States"
+  },
+  "40.46,-74.00": {
+    "town": "Middletown Township",
+    "county": "Monmouth County",
+    "state": "New Jersey",
+    "country": "United States"
+  },
   "40.47,-121.51": {
     "county": "Shasta County",
     "state": "California",
@@ -2136,6 +2745,21 @@
   "40.48,-121.46": {
     "county": "Shasta County",
     "state": "California",
+    "country": "United States"
+  },
+  "40.55,-121.32": {
+    "county": "Lassen County",
+    "state": "California",
+    "country": "United States"
+  },
+  "40.56,45.01": {
+    "state": "Gegharkunik Province",
+    "country": "Armenia"
+  },
+  "40.59,-73.92": {
+    "city": "New York",
+    "county": "Kings County",
+    "state": "New York",
     "country": "United States"
   },
   "40.60,-73.92": {
@@ -2212,6 +2836,12 @@
     "state": "New York",
     "country": "United States"
   },
+  "40.73,-74.00": {
+    "city": "New York",
+    "county": "New York County",
+    "state": "New York",
+    "country": "United States"
+  },
   "40.73,-74.03": {
     "city": "Jersey City",
     "county": "Hudson County",
@@ -2252,10 +2882,22 @@
     "state": "New York",
     "country": "United States"
   },
+  "40.77,-73.97": {
+    "city": "New York",
+    "county": "New York County",
+    "state": "New York",
+    "country": "United States"
+  },
   "40.77,-74.02": {
     "town": "Weehawken",
     "county": "Hudson County",
     "state": "New Jersey",
+    "country": "United States"
+  },
+  "40.79,-73.96": {
+    "city": "New York",
+    "county": "New York County",
+    "state": "New York",
     "country": "United States"
   },
   "40.82,-72.58": {
@@ -2324,6 +2966,11 @@
     "country": "North Macedonia"
   },
   "41.19,-122.29": {
+    "county": "Siskiyou County",
+    "state": "California",
+    "country": "United States"
+  },
+  "41.22,-122.38": {
     "county": "Siskiyou County",
     "state": "California",
     "country": "United States"
@@ -2402,6 +3049,11 @@
     "municipality": "Municipality of Struga",
     "country": "North Macedonia"
   },
+  "41.42,21.60": {
+    "village": "Prisad",
+    "municipality": "Municipality of Prilep",
+    "country": "North Macedonia"
+  },
   "41.44,21.62": {
     "village": "Prisad",
     "municipality": "Municipality of Prilep",
@@ -2452,9 +3104,25 @@
     "state": "California",
     "country": "United States"
   },
+  "41.62,20.94": {
+    "village": "Zajas",
+    "municipality": "Municipality of Kichevo",
+    "country": "North Macedonia"
+  },
   "41.62,70.14": {
     "state": "Tashkent Region",
     "country": "Uzbekistan"
+  },
+  "41.63,20.91": {
+    "village": "Kolari",
+    "municipality": "Municipality of Kichevo",
+    "country": "North Macedonia"
+  },
+  "41.72,2.93": {
+    "village": "Tossa de Mar",
+    "county": "la Selva",
+    "state": "Catalonia",
+    "country": "Spain"
   },
   "41.81,21.67": {
     "village": "Karabunishte",
@@ -2494,19 +3162,44 @@
     "state": "Lazio",
     "country": "Italy"
   },
+  "41.90,12.48": {
+    "city": "Rome",
+    "county": "Roma Capitale",
+    "state": "Lazio",
+    "country": "Italy"
+  },
   "41.92,70.32": {
     "state": "Tashkent Region",
     "country": "Uzbekistan"
+  },
+  "41.92,8.74": {
+    "city": "Ajaccio",
+    "municipality": "Ajaccio",
+    "county": "South Corsica",
+    "state": "Corsica",
+    "country": "France"
   },
   "41.94,-6.48": {
     "city": "Manzanal de Arriba",
     "state": "Castile and León",
     "country": "Spain"
   },
+  "41.95,-82.52": {
+    "town": "Leamington",
+    "county": "Essex County",
+    "state": "Ontario",
+    "country": "Canada"
+  },
   "41.96,22.34": {
     "village": "Nivichani",
     "municipality": "Municipality of Kochani",
     "country": "North Macedonia"
+  },
+  "41.97,-82.53": {
+    "town": "Leamington",
+    "county": "Essex County",
+    "state": "Ontario",
+    "country": "Canada"
   },
   "41.99,-6.55": {
     "city": "Puebla de Sanabria",
@@ -2571,6 +3264,13 @@
     "municipality": "Canillo",
     "country": "Andorra"
   },
+  "42.60,2.42": {
+    "village": "Codalet",
+    "municipality": "Prades",
+    "county": "Pyrénées-Orientales",
+    "state": "Occitania",
+    "country": "France"
+  },
   "42.61,54.30": {
     "county": "Qaraqïya District",
     "state": "Mangystau Region",
@@ -2585,6 +3285,13 @@
     "state": "Mangystau Region",
     "country": "Kazakhstan"
   },
+  "42.69,2.62": {
+    "village": "Ille-sur-Têt",
+    "municipality": "Prades",
+    "county": "Pyrénées-Orientales",
+    "state": "Occitania",
+    "country": "France"
+  },
   "42.77,1.35": {
     "village": "Aulus-les-Bains",
     "municipality": "Saint-Girons",
@@ -2592,12 +3299,24 @@
     "state": "Occitania",
     "country": "France"
   },
+  "42.81,44.75": {
+    "municipality": "сельское поселение Ляжги",
+    "county": "Dzheyrakhsky District",
+    "state": "Ingushetia",
+    "country": "Russia"
+  },
   "42.83,0.14": {
     "village": "Saint-Lary-Soulan",
     "municipality": "Bagnères-de-Bigorre",
     "county": "Hautes Pyrenees",
     "state": "Occitania",
     "country": "France"
+  },
+  "42.83,45.00": {
+    "municipality": "сельское поселение Гули",
+    "county": "Dzheyrakhsky District",
+    "state": "Ingushetia",
+    "country": "Russia"
   },
   "42.84,-0.49": {
     "village": "Laruns",
@@ -2617,6 +3336,9 @@
     "municipality": "Oloron-Sainte-Marie",
     "county": "Pyrénées-Atlantiques",
     "state": "Nouvelle-Aquitaine",
+    "country": "France"
+  },
+  "42.91,3.06": {
     "country": "France"
   },
   "42.93,2.26": {
@@ -2677,12 +3399,22 @@
     "state": "Kabardino-Balkaria",
     "country": "Russia"
   },
+  "43.39,3.67": {
+    "country": "France"
+  },
   "43.39,54.09": {
     "county": "Qaraqïya District",
     "state": "Mangystau Region",
     "country": "Kazakhstan"
   },
   "43.40,3.70": {
+    "town": "Sète",
+    "municipality": "Montpellier",
+    "county": "Hérault",
+    "state": "Occitania",
+    "country": "France"
+  },
+  "43.41,3.70": {
     "town": "Sète",
     "municipality": "Montpellier",
     "county": "Hérault",
@@ -2707,6 +3439,12 @@
     "state": "Marche",
     "country": "Italy"
   },
+  "43.44,41.30": {
+    "municipality": "Архызское сельское поселение",
+    "county": "Zelenchuksky District",
+    "state": "Karachay-Cherkessia",
+    "country": "Russia"
+  },
   "43.46,-1.58": {
     "country": "France"
   },
@@ -2719,6 +3457,13 @@
     "village": "Roquebrun",
     "municipality": "Béziers",
     "county": "Hérault",
+    "state": "Occitania",
+    "country": "France"
+  },
+  "43.52,1.41": {
+    "village": "Portet-sur-Garonne",
+    "municipality": "Muret",
+    "county": "Haute-Garonne",
     "state": "Occitania",
     "country": "France"
   },
@@ -2746,6 +3491,19 @@
     "county": "Raska Administrative District",
     "country": "Serbia"
   },
+  "43.60,3.37": {
+    "village": "Cabrières",
+    "municipality": "Lodève",
+    "county": "Hérault",
+    "state": "Occitania",
+    "country": "France"
+  },
+  "43.60,41.17": {
+    "municipality": "Урупское сельское поселение",
+    "county": "Urupsky District",
+    "state": "Karachay-Cherkessia",
+    "country": "Russia"
+  },
   "43.61,2.98": {
     "village": "Rosis",
     "municipality": "Béziers",
@@ -2764,9 +3522,21 @@
     "state": "Karachay-Cherkessia",
     "country": "Russia"
   },
+  "43.64,-79.39": {
+    "city": "Toronto",
+    "state": "Ontario",
+    "country": "Canada"
+  },
   "43.64,2.96": {
     "village": "Rosis",
     "municipality": "Béziers",
+    "county": "Hérault",
+    "state": "Occitania",
+    "country": "France"
+  },
+  "43.65,3.35": {
+    "village": "Liausson",
+    "municipality": "Lodève",
     "county": "Hérault",
     "state": "Occitania",
     "country": "France"
@@ -2783,11 +3553,25 @@
     "state": "Karachay-Cherkessia",
     "country": "Russia"
   },
+  "43.73,3.37": {
+    "village": "Le Bosc",
+    "municipality": "Lodève",
+    "county": "Hérault",
+    "state": "Occitania",
+    "country": "France"
+  },
   "43.80,15.97": {
     "city": "Grad Šibenik",
     "village": "Gradina",
     "county": "Šibenik-Knin County",
     "country": "Croatia"
+  },
+  "43.84,4.36": {
+    "city": "Nîmes",
+    "municipality": "Nîmes",
+    "county": "Gard",
+    "state": "Occitania",
+    "country": "France"
   },
   "43.89,-0.50": {
     "town": "Mont-de-Marsan",
@@ -2800,9 +3584,34 @@
     "town": "City of San Marino",
     "country": "San Marino"
   },
+  "43.93,2.14": {
+    "town": "Albi",
+    "municipality": "Albi",
+    "county": "Tarn",
+    "state": "Occitania",
+    "country": "France"
+  },
   "43.94,12.45": {
     "village": "Borgo Maggiore",
     "country": "San Marino"
+  },
+  "43.99,-79.20": {
+    "town": "Uxbridge",
+    "county": "Durham Region",
+    "state": "Ontario",
+    "country": "Canada"
+  },
+  "44.01,40.45": {
+    "municipality": "Даховское сельское поселение",
+    "county": "Maykopsky District",
+    "state": "Republic of Adygea",
+    "country": "Russia"
+  },
+  "44.04,40.43": {
+    "municipality": "Даховское сельское поселение",
+    "county": "Maykopsky District",
+    "state": "Republic of Adygea",
+    "country": "Russia"
   },
   "44.06,12.56": {
     "city": "Rimini",
@@ -2810,9 +3619,23 @@
     "state": "Emilia-Romagna",
     "country": "Italy"
   },
+  "44.09,3.07": {
+    "town": "Millau",
+    "municipality": "Millau",
+    "county": "Aveyron",
+    "state": "Occitania",
+    "country": "France"
+  },
   "44.10,9.73": {
     "state": "Liguria",
     "country": "Italy"
+  },
+  "44.11,1.08": {
+    "town": "Moissac",
+    "municipality": "Castelsarrasin",
+    "county": "Tarn-et-Garonne",
+    "state": "Occitania",
+    "country": "France"
   },
   "44.11,9.73": {
     "village": "Riomaggiore",
@@ -2856,6 +3679,10 @@
     "county": "Bologna",
     "state": "Emilia-Romagna",
     "country": "Italy"
+  },
+  "44.50,33.51": {
+    "state": "Sevastopol",
+    "country": "Ukraine"
   },
   "44.51,3.92": {
     "village": "Prévenchères",
@@ -2965,6 +3792,13 @@
     "county": "Tulcea",
     "country": "Romania"
   },
+  "45.26,6.25": {
+    "village": "Fontcouverte-la-Toussuire",
+    "municipality": "Saint-Jean-de-Maurienne",
+    "county": "Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
   "45.27,5.68": {
     "village": "Mont-Saint-Martin",
     "municipality": "Grenoble",
@@ -2985,6 +3819,17 @@
     "state": "Veneto",
     "country": "Italy"
   },
+  "45.43,29.37": {
+    "municipality": "Chilia Veche",
+    "county": "Tulcea",
+    "country": "Romania"
+  },
+  "45.50,-73.56": {
+    "city": "Montreal",
+    "county": "Urban agglomeration of Montreal",
+    "state": "Quebec",
+    "country": "Canada"
+  },
   "45.52,-122.68": {
     "city": "Portland",
     "county": "Multnomah County",
@@ -2996,6 +3841,18 @@
     "county": "Multnomah County",
     "state": "Oregon",
     "country": "United States"
+  },
+  "45.59,-78.37": {
+    "city": "Unorganized South Nipissing",
+    "county": "Nipissing District",
+    "state": "Ontario",
+    "country": "Canada"
+  },
+  "45.60,-64.95": {
+    "city": "Alma Parish",
+    "county": "Fundy Albert",
+    "state": "New Brunswick",
+    "country": "Canada"
   },
   "45.61,14.64": {
     "municipality": "Loški Potok",
@@ -3035,6 +3892,13 @@
     "state": "Lombardy",
     "country": "Italy"
   },
+  "45.90,6.13": {
+    "city": "Annecy",
+    "municipality": "Annecy",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
   "45.93,7.95": {
     "village": "Macugnaga",
     "municipality": "Bannio Anzino",
@@ -3054,26 +3918,76 @@
     "state": "Valais/Wallis",
     "country": "Switzerland"
   },
+  "46.01,7.77": {
+    "town": "Zermatt",
+    "county": "Visp",
+    "state": "Valais/Wallis",
+    "country": "Switzerland"
+  },
   "46.01,7.79": {
     "town": "Zermatt",
     "county": "Visp",
     "state": "Valais/Wallis",
     "country": "Switzerland"
   },
+  "46.02,14.57": {
+    "municipality": "Ljubljana",
+    "country": "Slovenia"
+  },
   "46.05,19.97": {
     "city": "Kanjiza Municipality",
     "county": "North Banat Administrative District",
     "country": "Serbia"
   },
+  "46.07,-71.98": {
+    "town": "Victoriaville",
+    "county": "Arthabaska",
+    "state": "Quebec",
+    "country": "Canada"
+  },
   "46.08,14.86": {
     "municipality": "Litija",
     "country": "Slovenia"
+  },
+  "46.11,7.07": {
+    "town": "Martigny",
+    "county": "Martigny",
+    "state": "Valais/Wallis",
+    "country": "Switzerland"
   },
   "46.11,7.64": {
     "city": "Anniviers",
     "county": "Sierre",
     "state": "Valais/Wallis",
     "country": "Switzerland"
+  },
+  "46.13,6.71": {
+    "village": "Verchaix",
+    "municipality": "Bonneville",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
+  "46.14,6.57": {
+    "village": "Taninges",
+    "municipality": "Bonneville",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
+  "46.15,6.77": {
+    "village": "Samoëns",
+    "municipality": "Bonneville",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
+  "46.15,6.79": {
+    "village": "Samoëns",
+    "municipality": "Bonneville",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
   },
   "46.17,8.66": {
     "city": "Centovalli",
@@ -3104,6 +4018,19 @@
   "46.21,6.16": {
     "city": "Geneva",
     "state": "Geneva",
+    "country": "Switzerland"
+  },
+  "46.21,6.74": {
+    "village": "Montriond",
+    "municipality": "Thonon-les-Bains",
+    "county": "Upper Savoy",
+    "state": "Auvergne-Rhône-Alpes",
+    "country": "France"
+  },
+  "46.23,7.36": {
+    "town": "Sion",
+    "county": "Sion",
+    "state": "Valais/Wallis",
     "country": "Switzerland"
   },
   "46.26,6.98": {
@@ -3165,6 +4092,12 @@
     "county": "Međimurje County",
     "country": "Croatia"
   },
+  "46.40,10.03": {
+    "village": "Poschiavo",
+    "county": "Bernina",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
   "46.40,12.48": {
     "village": "Cimolais",
     "county": "Pordenone",
@@ -3195,6 +4128,12 @@
     "state": "Bern",
     "country": "Switzerland"
   },
+  "46.43,9.93": {
+    "village": "Pontresina",
+    "county": "Maloja",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
   "46.45,14.18": {
     "village": "Feistritz im Rosental",
     "county": "Bezirk Klagenfurt-Land",
@@ -3207,6 +4146,12 @@
     "county": "Provincia di Trento",
     "state": "Trentino – Alto Adige/Südtirol",
     "country": "Italy"
+  },
+  "46.48,6.78": {
+    "village": "Chexbres",
+    "county": "District de Lavaux-Oron",
+    "state": "Vaud",
+    "country": "Switzerland"
   },
   "46.49,12.04": {
     "city": "Colle Santa Lucia",
@@ -3226,6 +4171,12 @@
     "county": "Allier",
     "state": "Auvergne-Rhône-Alpes",
     "country": "France"
+  },
+  "46.51,12.05": {
+    "city": "Cortina d'Ampezzo",
+    "county": "Belluno",
+    "state": "Veneto",
+    "country": "Italy"
   },
   "46.52,10.41": {
     "town": "Bormio",
@@ -3256,6 +4207,24 @@
     "state": "Uri",
     "country": "Switzerland"
   },
+  "46.60,10.08": {
+    "village": "S-chanf",
+    "county": "Maloja",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
+  "46.61,10.05": {
+    "village": "S-chanf",
+    "county": "Maloja",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
+  "46.61,14.04": {
+    "town": "Velden am Wörther See",
+    "county": "Bezirk Villach-Land",
+    "state": "Carinthia",
+    "country": "Austria"
+  },
   "46.61,7.92": {
     "village": "Lauterbrunnen",
     "county": "Interlaken-Oberhasli administrative district",
@@ -3267,6 +4236,18 @@
     "county": "Korporation Ursern",
     "state": "Uri",
     "country": "Switzerland"
+  },
+  "46.63,14.15": {
+    "town": "Pörtschach am Wörther See",
+    "county": "Bezirk Klagenfurt-Land",
+    "state": "Carinthia",
+    "country": "Austria"
+  },
+  "46.64,14.16": {
+    "town": "Pörtschach am Wörther See",
+    "county": "Bezirk Klagenfurt-Land",
+    "state": "Carinthia",
+    "country": "Austria"
   },
   "46.65,12.19": {
     "city": "Prags - Braies",
@@ -3295,10 +4276,30 @@
     "state": "Trentino – Alto Adige/Südtirol",
     "country": "Italy"
   },
+  "46.70,11.50": {
+    "town": "Klausen - Chiusa",
+    "municipality": "Eisacktal - Valle Isarco",
+    "county": "South Tyrol",
+    "state": "Trentino – Alto Adige/Südtirol",
+    "country": "Italy"
+  },
   "46.70,8.60": {
     "village": "Wassen",
     "state": "Uri",
     "country": "Switzerland"
+  },
+  "46.73,10.35": {
+    "village": "Scuol",
+    "county": "Engiadina Bassa/Val Müstair",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
+  "46.73,10.44": {
+    "village": "Mals - Malles Venosta",
+    "municipality": "Vinschgau - Val Venosta",
+    "county": "South Tyrol",
+    "state": "Trentino – Alto Adige/Südtirol",
+    "country": "Italy"
   },
   "46.73,14.42": {
     "village": "Magdalensberg",
@@ -3311,6 +4312,12 @@
     "county": "Surselva",
     "state": "Grisons",
     "country": "Switzerland"
+  },
+  "46.75,14.30": {
+    "village": "Liebenfels",
+    "county": "Bezirk St. Veit an der Glan",
+    "state": "Carinthia",
+    "country": "Austria"
   },
   "46.75,14.44": {
     "village": "Sankt Georgen am Längsee",
@@ -3348,6 +4355,12 @@
     "state": "Grisons",
     "country": "Switzerland"
   },
+  "46.78,-71.28": {
+    "city": "Quebec",
+    "county": "Urban agglomeration of Québec",
+    "state": "Quebec",
+    "country": "Canada"
+  },
   "46.78,9.10": {
     "village": "Breil/Brigels",
     "county": "Surselva",
@@ -3379,6 +4392,18 @@
     "county": "Urban agglomeration of Québec",
     "state": "Quebec",
     "country": "Canada"
+  },
+  "46.79,-71.27": {
+    "city": "Quebec",
+    "county": "Urban agglomeration of Québec",
+    "state": "Quebec",
+    "country": "Canada"
+  },
+  "46.79,10.09": {
+    "village": "Zernez",
+    "county": "Engiadina Bassa/Val Müstair",
+    "state": "Grisons",
+    "country": "Switzerland"
   },
   "46.79,10.30": {
     "village": "Scuol",
@@ -3416,6 +4441,12 @@
     "state": "Fribourg",
     "country": "Switzerland"
   },
+  "46.82,9.41": {
+    "village": "Domat/Ems",
+    "county": "Imboden",
+    "state": "Grisons",
+    "country": "Switzerland"
+  },
   "46.83,10.67": {
     "city": "Graun - Curon Venosta",
     "municipality": "Vinschgau - Val Venosta",
@@ -3440,11 +4471,23 @@
     "state": "Washington",
     "country": "United States"
   },
+  "46.85,-71.21": {
+    "city": "Quebec",
+    "county": "Urban agglomeration of Québec",
+    "state": "Quebec",
+    "country": "Canada"
+  },
   "46.85,10.34": {
     "city": "Valsot",
     "county": "Engiadina Bassa/Val Müstair",
     "state": "Grisons",
     "country": "Switzerland"
+  },
+  "46.86,-71.27": {
+    "city": "Quebec",
+    "county": "Urban agglomeration of Québec",
+    "state": "Quebec",
+    "country": "Canada"
   },
   "46.89,-71.15": {
     "city": "Quebec",
@@ -3457,6 +4500,13 @@
     "county": "Urban agglomeration of Québec",
     "state": "Quebec",
     "country": "Canada"
+  },
+  "46.93,19.41": {
+    "town": "Kerekegyháza",
+    "municipality": "Kecskeméti járás",
+    "county": "Bács-Kiskun",
+    "state": "Great Plain and North",
+    "country": "Hungary"
   },
   "46.93,6.72": {
     "village": "Provence",
@@ -3573,6 +4623,18 @@
     "state": "Schwyz",
     "country": "Switzerland"
   },
+  "47.09,9.36": {
+    "village": "Flums",
+    "county": "Wahlkreis Sarganserland",
+    "state": "St. Gallen",
+    "country": "Switzerland"
+  },
+  "47.10,19.10": {
+    "village": "Apaj",
+    "municipality": "Ráckevei járás",
+    "county": "Pest",
+    "country": "Hungary"
+  },
   "47.10,8.55": {
     "village": "Walchwil",
     "state": "Zug",
@@ -3624,12 +4686,24 @@
     "state": "St. Gallen",
     "country": "Switzerland"
   },
+  "47.24,11.80": {
+    "village": "Hippach",
+    "county": "Bezirk Schwaz",
+    "state": "Tyrol",
+    "country": "Austria"
+  },
   "47.25,1.35": {
     "village": "Saint-Aignan",
     "municipality": "Romorantin-Lanthenay",
     "county": "Loir-et-Cher",
     "state": "Centre-Val de Loire",
     "country": "France"
+  },
+  "47.27,8.50": {
+    "village": "Aeugst am Albis",
+    "county": "Bezirk Affoltern",
+    "state": "Zurich",
+    "country": "Switzerland"
   },
   "47.28,9.41": {
     "city": "Schwende-Rüte",
@@ -3659,6 +4733,12 @@
     "state": "Vorarlberg",
     "country": "Austria"
   },
+  "47.37,8.54": {
+    "city": "Zurich",
+    "county": "District Zurich",
+    "state": "Zurich",
+    "country": "Switzerland"
+  },
   "47.37,8.57": {
     "city": "Zurich",
     "county": "District Zurich",
@@ -3669,6 +4749,10 @@
     "village": "Schwarzenberg",
     "county": "Bezirk Bregenz",
     "state": "Vorarlberg",
+    "country": "Austria"
+  },
+  "47.48,13.19": {
+    "state": "Salzburg",
     "country": "Austria"
   },
   "47.50,-123.78": {
@@ -3781,6 +4865,12 @@
     "county": "Landkreis Berchtesgadener Land",
     "state": "Bavaria",
     "country": "Germany"
+  },
+  "47.63,12.79": {
+    "village": "Unken",
+    "county": "Bezirk Zell am See",
+    "state": "Salzburg",
+    "country": "Austria"
   },
   "47.63,12.88": {
     "village": "Ramsau bei Berchtesgaden",
@@ -3909,6 +4999,21 @@
     "state": "Pays de la Loire",
     "country": "France"
   },
+  "48.00,30.99": {
+    "municipality": "Мигіївська сільська громада",
+    "state": "Mykolaiv Oblast",
+    "country": "Ukraine"
+  },
+  "48.00,7.85": {
+    "city": "Freiburg im Breisgau",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
+  "48.02,30.96": {
+    "municipality": "Первомайська міська громада",
+    "state": "Mykolaiv Oblast",
+    "country": "Ukraine"
+  },
   "48.09,9.21": {
     "town": "Sigmaringen",
     "municipality": "GVV Sigmaringen",
@@ -3960,6 +5065,12 @@
     "city": "Vienna",
     "country": "Austria"
   },
+  "48.21,46.84": {
+    "municipality": "городское поселение Нижний Баскунчак",
+    "county": "Akhtubinsky District",
+    "state": "Astrakhan Oblast",
+    "country": "Russia"
+  },
   "48.22,14.78": {
     "village": "Klam",
     "county": "Bezirk Perg",
@@ -4001,12 +5112,29 @@
     "state": "Upper Austria",
     "country": "Austria"
   },
+  "48.29,25.94": {
+    "municipality": "Chernivtsi Urban Hromada",
+    "state": "Chernivtsi Oblast",
+    "country": "Ukraine"
+  },
+  "48.31,15.42": {
+    "city": "Schönbühel-Aggsbach",
+    "county": "Bezirk Melk",
+    "state": "Lower Austria",
+    "country": "Austria"
+  },
   "48.33,0.77": {
     "village": "Saint-Hilaire-sur-Erre",
     "municipality": "Mortagne-au-Perche",
     "county": "Orne",
     "state": "Normandy",
     "country": "France"
+  },
+  "48.33,24.46": {
+    "municipality": "Polianytsia Rural Hromada",
+    "county": "Nadvirna Raion",
+    "state": "Ivano-Frankivsk Oblast",
+    "country": "Ukraine"
   },
   "48.35,15.61": {
     "city": "Paudorf",
@@ -4050,6 +5178,18 @@
     "county": "District of Banská Štiavnica",
     "country": "Slovakia"
   },
+  "48.46,-123.37": {
+    "city": "Saanich",
+    "county": "Capital Regional District",
+    "state": "British Columbia",
+    "country": "Canada"
+  },
+  "48.46,24.56": {
+    "municipality": "Yaremche Urban Hromada",
+    "county": "Nadvirna Raion",
+    "state": "Ivano-Frankivsk Oblast",
+    "country": "Ukraine"
+  },
   "48.49,9.40": {
     "town": "Bad Urach",
     "municipality": "VVG der Stadt Bad Urach",
@@ -4064,10 +5204,22 @@
     "state": "Baden-Württemberg",
     "country": "Germany"
   },
+  "48.52,9.06": {
+    "town": "Tübingen",
+    "county": "Landkreis Tübingen",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "48.57,13.47": {
     "town": "Passau",
     "state": "Bavaria",
     "country": "Germany"
+  },
+  "48.59,-124.35": {
+    "city": "Juan de Fuca Electoral Area",
+    "county": "Capital Regional District",
+    "state": "British Columbia",
+    "country": "Canada"
   },
   "48.62,-1.49": {
     "country": "France"
@@ -4084,6 +5236,11 @@
     "county": "Landkreis Rastatt",
     "state": "Baden-Württemberg",
     "country": "Germany"
+  },
+  "48.68,28.86": {
+    "municipality": "Tulchyn Urban Hromada",
+    "state": "Vinnytsia Oblast",
+    "country": "Ukraine"
   },
   "48.69,9.83": {
     "town": "Donzdorf",
@@ -4155,6 +5312,16 @@
     "state": "Ile-de-France",
     "country": "France"
   },
+  "48.86,2.33": {
+    "city": "Paris",
+    "state": "Ile-de-France",
+    "country": "France"
+  },
+  "48.89,2.34": {
+    "city": "Paris",
+    "state": "Ile-de-France",
+    "country": "France"
+  },
   "48.93,2.31": {
     "town": "Gennevilliers",
     "municipality": "Nanterre",
@@ -4197,6 +5364,11 @@
     "state": "Ile-de-France",
     "country": "France"
   },
+  "48.98,8.39": {
+    "city": "Karlsruhe",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "48.99,2.21": {
     "town": "Franconville",
     "municipality": "Argenteuil",
@@ -4211,8 +5383,19 @@
     "state": "Ile-de-France",
     "country": "France"
   },
+  "49.00,8.40": {
+    "city": "Karlsruhe",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "49.01,8.34": {
     "city": "Karlsruhe",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
+  "49.01,9.32": {
+    "city": "Großbottwar",
+    "county": "Landkreis Ludwigsburg",
     "state": "Baden-Württemberg",
     "country": "Germany"
   },
@@ -4235,6 +5418,13 @@
     "state": "Bavaria",
     "country": "Germany"
   },
+  "49.04,9.31": {
+    "town": "Beilstein",
+    "municipality": "GVV Schozach-Bottwartal",
+    "county": "Landkreis Heilbronn",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "49.05,2.31": {
     "village": "Baillet-en-France",
     "municipality": "Sarcelles",
@@ -4249,9 +5439,28 @@
     "state": "Baden-Württemberg",
     "country": "Germany"
   },
+  "49.07,9.38": {
+    "city": "Beilstein",
+    "municipality": "GVV Schozach-Bottwartal",
+    "county": "Landkreis Heilbronn",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "49.08,9.01": {
     "village": "Güglingen",
     "municipality": "GVV Oberes Zabergäu",
+    "county": "Landkreis Heilbronn",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
+  "49.09,27.07": {
+    "municipality": "Zinkiv Rural Hromada",
+    "state": "Khmelnytskyi Oblast",
+    "country": "Ukraine"
+  },
+  "49.09,9.39": {
+    "city": "Löwenstein",
+    "municipality": "VVG der Gemeinde Obersulm",
     "county": "Landkreis Heilbronn",
     "state": "Baden-Württemberg",
     "country": "Germany"
@@ -4372,6 +5581,13 @@
     "state": "Saarland",
     "country": "Germany"
   },
+  "49.24,9.12": {
+    "town": "Bad Rappenau",
+    "municipality": "VVG der Stadt Bad Rappenau",
+    "county": "Landkreis Heilbronn",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "49.25,6.84": {
     "town": "Völklingen",
     "county": "Regionalverband Saarbrücken",
@@ -4419,6 +5635,28 @@
   "49.29,-0.20": {
     "country": "France"
   },
+  "49.31,28.56": {
+    "municipality": "Stryzhavka Settlement Hromada",
+    "state": "Vinnytsia Oblast",
+    "country": "Ukraine"
+  },
+  "49.32,8.13": {
+    "town": "Neustadt an der Weinstraße",
+    "state": "Rhineland-Palatinate",
+    "country": "Germany"
+  },
+  "49.32,8.43": {
+    "town": "Speyer",
+    "state": "Rhineland-Palatinate",
+    "country": "Germany"
+  },
+  "49.33,-1.71": {
+    "city": "Port-Bail-sur-Mer",
+    "municipality": "Cherbourg",
+    "county": "Manche",
+    "state": "Normandy",
+    "country": "France"
+  },
   "49.38,8.56": {
     "town": "Schwetzingen",
     "county": "Rhein-Neckar-Kreis",
@@ -4434,6 +5672,13 @@
     "state": "Baden-Württemberg",
     "country": "Germany"
   },
+  "49.42,8.98": {
+    "village": "Schönbrunn",
+    "municipality": "VVG der Stadt Eberbach",
+    "county": "Rhein-Neckar-Kreis",
+    "state": "Baden-Württemberg",
+    "country": "Germany"
+  },
   "49.43,-123.01": {
     "city": "Electoral Area A",
     "county": "Metro Vancouver Regional District",
@@ -4444,6 +5689,13 @@
     "city": "Schengen",
     "county": "Canton Remich",
     "country": "Luxembourg"
+  },
+  "49.50,21.17": {
+    "village": "Kwiatoń",
+    "municipality": "gmina Uście Gorlickie",
+    "county": "Gorlice County",
+    "state": "Lesser Poland Voivodeship",
+    "country": "Poland"
   },
   "49.52,15.91": {
     "country": "Czechia"
@@ -4466,6 +5718,16 @@
     "country": "Ukraine"
   },
   "49.71,0.19": {
+    "country": "France"
+  },
+  "49.71,0.21": {
+    "village": "Étretat",
+    "municipality": "Le Havre",
+    "county": "Seine-Maritime",
+    "state": "Normandy",
+    "country": "France"
+  },
+  "49.72,0.22": {
     "country": "France"
   },
   "49.74,10.96": {
@@ -4495,6 +5757,12 @@
     "city": "Trier",
     "municipality": "Trierweiler",
     "state": "Rhineland-Palatinate",
+    "country": "Germany"
+  },
+  "49.78,9.92": {
+    "city": "Würzburg",
+    "county": "Würzburg",
+    "state": "Bavaria",
     "country": "Germany"
   },
   "49.80,20.65": {
@@ -4537,6 +5805,18 @@
     "municipality": "Trier-Land",
     "county": "Landkreis Trier-Saarburg",
     "state": "Rhineland-Palatinate",
+    "country": "Germany"
+  },
+  "49.90,28.57": {
+    "municipality": "Berdychiv Urban Hromada",
+    "county": "Berdychiv Raion",
+    "state": "Zhytomyr Oblast",
+    "country": "Ukraine"
+  },
+  "49.92,11.08": {
+    "village": "Litzendorf",
+    "county": "Landkreis Bamberg",
+    "state": "Bavaria",
     "country": "Germany"
   },
   "49.94,14.20": {
@@ -4587,6 +5867,11 @@
     "state": "Hesse",
     "country": "Germany"
   },
+  "49.98,9.14": {
+    "county": "Aschaffenburg",
+    "state": "Bavaria",
+    "country": "Germany"
+  },
   "49.99,19.60": {
     "village": "Łączany",
     "municipality": "gmina Brzeźnica",
@@ -4620,6 +5905,13 @@
     "county": "El Carmen de Atrato",
     "state": "Chocó",
     "country": "Colombia"
+  },
+  "50.01,19.79": {
+    "village": "Ściejowice",
+    "municipality": "gmina Liszki",
+    "county": "Kraków County",
+    "state": "Lesser Poland Voivodeship",
+    "country": "Poland"
   },
   "50.04,11.86": {
     "city": "Neubauer Forst Nord",
@@ -4684,6 +5976,11 @@
     "state": "Rhineland-Palatinate",
     "country": "Germany"
   },
+  "50.08,8.23": {
+    "city": "Wiesbaden",
+    "state": "Hesse",
+    "country": "Germany"
+  },
   "50.10,8.66": {
     "city": "Frankfurt",
     "state": "Hesse",
@@ -4694,6 +5991,11 @@
     "county": "Strathcona Regional District",
     "state": "British Columbia",
     "country": "Canada"
+  },
+  "50.11,8.68": {
+    "city": "Frankfurt",
+    "state": "Hesse",
+    "country": "Germany"
   },
   "50.11,8.71": {
     "city": "Frankfurt",
@@ -4725,6 +6027,12 @@
     "municipality": "Hunsrück-Mittelrhein",
     "county": "Rhein-Hunsrück-Kreis",
     "state": "Rhineland-Palatinate",
+    "country": "Germany"
+  },
+  "50.17,11.26": {
+    "town": "Burgkunstadt",
+    "county": "Landkreis Lichtenfels",
+    "state": "Bavaria",
     "country": "Germany"
   },
   "50.21,8.48": {
@@ -4798,6 +6106,16 @@
     "city": "Kyiv",
     "country": "Ukraine"
   },
+  "50.45,30.53": {
+    "city": "Kyiv",
+    "country": "Ukraine"
+  },
+  "50.47,10.02": {
+    "municipality": "Ehrenberg (Rhön)",
+    "county": "Landkreis Fulda",
+    "state": "Hesse",
+    "country": "Germany"
+  },
   "50.49,10.06": {
     "village": "Hausen",
     "municipality": "Fladungen (VGem)",
@@ -4805,7 +6123,27 @@
     "state": "Bavaria",
     "country": "Germany"
   },
+  "50.49,6.00": {
+    "town": "Stavelot",
+    "village": "Francorchamps",
+    "county": "Verviers",
+    "state": "Liège",
+    "country": "Belgium"
+  },
   "50.49,9.92": {
+    "municipality": "Poppenhausen (Wasserkuppe)",
+    "county": "Landkreis Fulda",
+    "state": "Hesse",
+    "country": "Germany"
+  },
+  "50.50,10.08": {
+    "village": "Hausen",
+    "municipality": "Fladungen (VGem)",
+    "county": "Landkreis Rhön-Grabfeld",
+    "state": "Bavaria",
+    "country": "Germany"
+  },
+  "50.50,9.93": {
     "municipality": "Poppenhausen (Wasserkuppe)",
     "county": "Landkreis Fulda",
     "state": "Hesse",
@@ -4819,6 +6157,12 @@
   },
   "50.54,9.91": {
     "municipality": "Hofbieber",
+    "county": "Landkreis Fulda",
+    "state": "Hesse",
+    "country": "Germany"
+  },
+  "50.55,9.68": {
+    "town": "Fulda",
     "county": "Landkreis Fulda",
     "state": "Hesse",
     "country": "Germany"
@@ -4849,12 +6193,25 @@
     "state": "Thuringia",
     "country": "Germany"
   },
+  "50.63,5.60": {
+    "city": "Liège",
+    "town": "Grivegnée",
+    "county": "Liège",
+    "state": "Liège",
+    "country": "Belgium"
+  },
   "50.67,2.90": {
     "village": "La Chapelle-d'Armentières",
     "municipality": "Lille",
     "county": "Nord",
     "state": "Hauts-de-France",
     "country": "France"
+  },
+  "50.67,7.21": {
+    "town": "Königswinter",
+    "county": "Rhein-Sieg-Kreis",
+    "state": "North Rhine-Westphalia",
+    "country": "Germany"
   },
   "50.70,11.11": {
     "town": "Königsee",
@@ -4899,6 +6256,12 @@
     "state": "North Rhine-Westphalia",
     "country": "Germany"
   },
+  "50.83,35.03": {
+    "municipality": "Верхньосироватська сільська громада",
+    "county": "Sumy Raion",
+    "state": "Sumy Oblast",
+    "country": "Ukraine"
+  },
   "50.85,4.26": {
     "town": "Dilbeek",
     "county": "Halle-Vilvoorde",
@@ -4915,10 +6278,26 @@
     "state": "Alberta",
     "country": "Canada"
   },
+  "50.97,10.31": {
+    "town": "Eisenach",
+    "county": "Wartburgkreis",
+    "state": "Thuringia",
+    "country": "Germany"
+  },
+  "50.98,11.33": {
+    "town": "Weimar",
+    "state": "Thuringia",
+    "country": "Germany"
+  },
   "51.02,11.03": {
     "city": "Erfurt",
     "state": "Thuringia",
     "country": "Germany"
+  },
+  "51.03,-114.00": {
+    "city": "Calgary",
+    "state": "Alberta",
+    "country": "Canada"
   },
   "51.04,-114.06": {
     "city": "Calgary",
@@ -4941,7 +6320,18 @@
     "state": "Alberta",
     "country": "Canada"
   },
+  "51.08,19.42": {
+    "town": "Radomsko",
+    "county": "Radomsko County",
+    "state": "Łódź Voivodeship",
+    "country": "Poland"
+  },
   "51.10,17.08": {
+    "city": "Wrocław",
+    "state": "Lower Silesian Voivodeship",
+    "country": "Poland"
+  },
+  "51.12,17.04": {
     "city": "Wrocław",
     "state": "Lower Silesian Voivodeship",
     "country": "Poland"
@@ -4956,6 +6346,11 @@
     "county": "Improvement District No. 9",
     "state": "Alberta",
     "country": "Canada"
+  },
+  "51.21,-2.64": {
+    "county": "Somerset",
+    "state": "England",
+    "country": "United Kingdom"
   },
   "51.25,-116.00": {
     "county": "Improvement District No. 9",
@@ -4978,6 +6373,11 @@
     "county": "Improvement District No. 9",
     "state": "Alberta",
     "country": "Canada"
+  },
+  "51.34,12.37": {
+    "city": "Leipzig",
+    "state": "Saxony",
+    "country": "Germany"
   },
   "51.36,9.35": {
     "municipality": "Zierenberg",
@@ -5011,6 +6411,11 @@
     "state": "England",
     "country": "United Kingdom"
   },
+  "51.44,6.81": {
+    "city": "Duisburg",
+    "state": "North Rhine-Westphalia",
+    "country": "Germany"
+  },
   "51.46,-3.17": {
     "city": "Cardiff",
     "county": "Cardiff",
@@ -5029,6 +6434,11 @@
     "country": "Ukraine"
   },
   "51.50,-0.06": {
+    "city": "Greater London",
+    "state": "England",
+    "country": "United Kingdom"
+  },
+  "51.51,-0.04": {
     "city": "Greater London",
     "state": "England",
     "country": "United Kingdom"
@@ -5146,8 +6556,20 @@
     "state": "Saxony-Anhalt",
     "country": "Germany"
   },
+  "51.83,7.21": {
+    "town": "Dülmen",
+    "county": "Kreis Coesfeld",
+    "state": "North Rhine-Westphalia",
+    "country": "Germany"
+  },
   "51.83,7.26": {
     "town": "Dülmen",
+    "county": "Kreis Coesfeld",
+    "state": "North Rhine-Westphalia",
+    "country": "Germany"
+  },
+  "51.85,7.47": {
+    "town": "Senden",
     "county": "Kreis Coesfeld",
     "state": "North Rhine-Westphalia",
     "country": "Germany"
@@ -5155,6 +6577,12 @@
   "51.85,8.68": {
     "town": "Hövelhof",
     "county": "Kreis Paderborn",
+    "state": "North Rhine-Westphalia",
+    "country": "Germany"
+  },
+  "51.86,7.27": {
+    "town": "Dülmen",
+    "county": "Kreis Coesfeld",
     "state": "North Rhine-Westphalia",
     "country": "Germany"
   },
@@ -5205,6 +6633,12 @@
     "city": "Brest",
     "state": "Brest Region",
     "country": "Belarus"
+  },
+  "52.12,4.99": {
+    "village": "Haarzuilens",
+    "municipality": "Utrecht",
+    "state": "Utrecht",
+    "country": "Netherlands"
   },
   "52.14,9.71": {
     "town": "Elze",
@@ -5257,6 +6691,12 @@
     "state": "Brandenburg",
     "country": "Germany"
   },
+  "52.44,0.93": {
+    "city": "Breckland District",
+    "county": "Norfolk",
+    "state": "England",
+    "country": "United Kingdom"
+  },
   "52.46,5.13": {
     "village": "Marken",
     "municipality": "Waterland",
@@ -5270,6 +6710,15 @@
   "52.52,13.37": {
     "city": "Berlin",
     "country": "Germany"
+  },
+  "52.52,13.38": {
+    "city": "Berlin",
+    "country": "Germany"
+  },
+  "52.56,158.07": {
+    "county": "Yelizovsky District",
+    "state": "Kamchatka Krai",
+    "country": "Russia"
   },
   "52.56,5.92": {
     "town": "Kampen",
@@ -5330,6 +6779,12 @@
     "state": "Drenthe",
     "country": "Netherlands"
   },
+  "52.87,20.60": {
+    "town": "Ciechanów",
+    "county": "Ciechanów County",
+    "state": "Masovian Voivodeship",
+    "country": "Poland"
+  },
   "52.87,5.53": {
     "village": "Harich",
     "municipality": "De Fryske Marren",
@@ -5355,6 +6810,12 @@
   "52.96,5.75": {
     "town": "Joure",
     "municipality": "De Fryske Marren",
+    "state": "Frisia",
+    "country": "Netherlands"
+  },
+  "52.96,6.14": {
+    "village": "Oldeberkoop",
+    "municipality": "Ooststellingwerf",
     "state": "Frisia",
     "country": "Netherlands"
   },
@@ -5410,6 +6871,12 @@
     "state": "Wales",
     "country": "United Kingdom"
   },
+  "53.10,5.97": {
+    "village": "De Veenhoop",
+    "municipality": "Smallingerland",
+    "state": "Frisia",
+    "country": "Netherlands"
+  },
   "53.11,-2.21": {
     "city": "Newcastle-under-Lyme",
     "county": "Staffordshire",
@@ -5425,6 +6892,12 @@
     "county": "Conwy",
     "state": "Wales",
     "country": "United Kingdom"
+  },
+  "53.12,106.97": {
+    "municipality": "Шара-Тоготское сельское поселение",
+    "county": "Ольхонский район",
+    "state": "Irkutsk Oblast",
+    "country": "Russia"
   },
   "53.16,13.40": {
     "town": "Templin",
@@ -5444,6 +6917,12 @@
     "county": "Mońki County",
     "state": "Podlachia Voivodeship",
     "country": "Poland"
+  },
+  "53.26,5.53": {
+    "village": "Tzummarum",
+    "municipality": "Waadhoeke",
+    "state": "Frisia",
+    "country": "Netherlands"
   },
   "53.27,-9.05": {
     "country": "Ireland"
@@ -5510,11 +6989,19 @@
     "city": "Hamburg",
     "country": "Germany"
   },
+  "53.55,9.96": {
+    "city": "Hamburg",
+    "country": "Germany"
+  },
   "53.56,-9.89": {
     "city": "Conamara Municipal District",
     "municipality": "County Galway",
     "county": "County Galway",
     "country": "Ireland"
+  },
+  "53.57,9.98": {
+    "city": "Hamburg",
+    "country": "Germany"
   },
   "53.63,11.42": {
     "city": "Schwerin",
@@ -5557,14 +7044,29 @@
     "state": "Tula Oblast",
     "country": "Russia"
   },
+  "54.10,11.59": {
+    "city": "Küstengewässer einschließlich Anteil am Festlandsockel",
+    "state": "Mecklenburg-Vorpommern",
+    "country": "Germany"
+  },
   "54.13,20.58": {
     "town": "Lidzbark Warmiński",
     "county": "Lidzbark County",
     "state": "Warmian-Masurian Voivodeship",
     "country": "Poland"
   },
+  "54.14,12.13": {
+    "city": "Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "country": "Germany"
+  },
   "54.15,12.11": {
     "city": "Rostock",
+    "state": "Mecklenburg-Vorpommern",
+    "country": "Germany"
+  },
+  "54.19,12.09": {
+    "city": "Küstengewässer einschließlich Anteil am Festlandsockel",
     "state": "Mecklenburg-Vorpommern",
     "country": "Germany"
   },
@@ -5577,6 +7079,18 @@
     "county": "North Yorkshire",
     "state": "England",
     "country": "United Kingdom"
+  },
+  "54.31,13.09": {
+    "town": "Stralsund",
+    "county": "Vorpommern-Rügen",
+    "state": "Mecklenburg-Vorpommern",
+    "country": "Germany"
+  },
+  "54.32,10.13": {
+    "city": "Kiel",
+    "municipality": "Altenholz",
+    "state": "Schleswig-Holstein",
+    "country": "Germany"
   },
   "54.39,12.53": {
     "city": "Born a. Darß",
@@ -5605,10 +7119,19 @@
     "state": "England",
     "country": "United Kingdom"
   },
+  "55.21,-6.12": {
+    "municipality": "Causeway Coast and Glens District",
+    "county": "County Londonderry",
+    "state": "Northern Ireland",
+    "country": "United Kingdom"
+  },
   "55.27,59.79": {
     "county": "Zlatoust",
     "state": "Chelyabinsk Oblast",
     "country": "Russia"
+  },
+  "55.34,11.04": {
+    "country": "Denmark"
   },
   "55.44,37.50": {
     "city": "Podolsk",
@@ -5629,6 +7152,12 @@
     "country": "Denmark"
   },
   "55.65,12.59": {
+    "city": "Copenhagen",
+    "municipality": "Copenhagen Municipality",
+    "state": "Capital Region of Denmark",
+    "country": "Denmark"
+  },
+  "55.68,12.57": {
     "city": "Copenhagen",
     "municipality": "Copenhagen Municipality",
     "state": "Capital Region of Denmark",
@@ -5663,6 +7192,11 @@
     "county": "Sergiyevo-Posadsky District",
     "state": "Moscow Oblast",
     "country": "Russia"
+  },
+  "56.40,-5.03": {
+    "county": "Argyll and Bute",
+    "state": "Scotland",
+    "country": "United Kingdom"
   },
   "56.45,-5.60": {
     "county": "Argyllshire",
@@ -5760,6 +7294,21 @@
     "county": "Västra Götaland County",
     "country": "Sweden"
   },
+  "58.35,11.46": {
+    "municipality": "Lysekils kommun",
+    "county": "Västra Götaland County",
+    "country": "Sweden"
+  },
+  "58.36,11.45": {
+    "municipality": "Lysekils kommun",
+    "county": "Västra Götaland County",
+    "country": "Sweden"
+  },
+  "58.38,11.26": {
+    "municipality": "Sotenäs kommun",
+    "county": "Västra Götaland County",
+    "country": "Sweden"
+  },
   "58.38,11.47": {
     "municipality": "Lysekils kommun",
     "county": "Västra Götaland County",
@@ -5770,12 +7319,32 @@
     "county": "Västra Götaland County",
     "country": "Sweden"
   },
+  "58.38,26.71": {
+    "municipality": "Tartu linn",
+    "county": "Tartu County",
+    "country": "Estonia"
+  },
+  "58.38,26.72": {
+    "municipality": "Tartu linn",
+    "county": "Tartu County",
+    "country": "Estonia"
+  },
   "58.39,11.45": {
     "municipality": "Lysekils kommun",
     "county": "Västra Götaland County",
     "country": "Sweden"
   },
   "58.40,11.41": {
+    "municipality": "Lysekils kommun",
+    "county": "Västra Götaland County",
+    "country": "Sweden"
+  },
+  "58.42,11.58": {
+    "municipality": "Lysekils kommun",
+    "county": "Västra Götaland County",
+    "country": "Sweden"
+  },
+  "58.48,11.55": {
     "municipality": "Lysekils kommun",
     "county": "Västra Götaland County",
     "country": "Sweden"
@@ -5910,6 +7479,11 @@
     "state": "Southern Province",
     "country": "Sri Lanka"
   },
+  "60.36,-152.85": {
+    "county": "Kenai Peninsula Borough",
+    "state": "Alaska",
+    "country": "United States"
+  },
   "60.79,11.17": {
     "city": "Hamar",
     "municipality": "Hamar",
@@ -5920,6 +7494,11 @@
     "municipality": "Ringsaker",
     "county": "Innlandet",
     "country": "Norway"
+  },
+  "61.09,-148.17": {
+    "county": "Unorganized Borough",
+    "state": "Alaska",
+    "country": "United States"
   },
   "61.29,25.53": {
     "city": "Asikkala",
@@ -5932,14 +7511,29 @@
     "state": "Alaska",
     "country": "United States"
   },
+  "61.69,9.55": {
+    "municipality": "Sel",
+    "county": "Innlandet",
+    "country": "Norway"
+  },
   "61.81,29.96": {
     "town": "Parikkala",
     "municipality": "Imatra sub-region",
     "state": "South Karelia",
     "country": "Finland"
   },
+  "61.84,-147.34": {
+    "county": "Matanuska-Susitna Borough",
+    "state": "Alaska",
+    "country": "United States"
+  },
   "61.84,8.57": {
     "municipality": "Lom",
+    "county": "Innlandet",
+    "country": "Norway"
+  },
+  "62.09,9.10": {
+    "municipality": "Lesja",
     "county": "Innlandet",
     "country": "Norway"
   },
@@ -5966,6 +7560,12 @@
     "county": "Trøndelag",
     "country": "Norway"
   },
+  "62.47,6.16": {
+    "city": "Ålesund",
+    "municipality": "Ålesund",
+    "county": "Møre og Romsdal",
+    "country": "Norway"
+  },
   "62.50,9.87": {
     "municipality": "Oppdal",
     "county": "Trøndelag",
@@ -5985,6 +7585,11 @@
     "municipality": "Örnsköldsviks kommun",
     "county": "Västernorrland County",
     "country": "Sweden"
+  },
+  "63.73,9.53": {
+    "municipality": "Ørland",
+    "county": "Trøndelag",
+    "country": "Norway"
   },
   "63.92,-22.20": {
     "county": "Grindavíkurbær",
@@ -6010,6 +7615,10 @@
     "county": "Sveitarfélagið Hornafjörður",
     "country": "Iceland"
   },
+  "64.15,-21.93": {
+    "city": "Reykjavik",
+    "country": "Iceland"
+  },
   "64.16,19.68": {
     "municipality": "Vindelns kommun",
     "county": "Västerbotten County",
@@ -6028,6 +7637,11 @@
     "country": "Iceland"
   },
   "65.02,35.70": {
+    "county": "Primorsky District",
+    "state": "Arkhangelsk Oblast",
+    "country": "Russia"
+  },
+  "65.02,35.71": {
     "county": "Primorsky District",
     "state": "Arkhangelsk Oblast",
     "country": "Russia"
@@ -6066,6 +7680,11 @@
   "66.17,-23.09": {
     "country": "Iceland"
   },
+  "66.23,13.92": {
+    "municipality": "Rana",
+    "county": "Nordland",
+    "country": "Norway"
+  },
   "66.29,14.09": {
     "municipality": "Rana",
     "county": "Nordland",
@@ -6081,10 +7700,21 @@
     "county": "Nordland",
     "country": "Norway"
   },
+  "67.02,17.82": {
+    "municipality": "Jokkmokks kommun",
+    "county": "Norrbotten County",
+    "country": "Sweden"
+  },
   "67.31,15.00": {
     "municipality": "Bodø",
     "county": "Nordland",
     "country": "Norway"
+  },
+  "67.36,27.10": {
+    "town": "Sodankylä",
+    "municipality": "Northern Lapland",
+    "state": "Lapland",
+    "country": "Finland"
   },
   "67.93,13.09": {
     "municipality": "Moskenes",
